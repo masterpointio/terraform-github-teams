@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/masterpointio/terraform-github-teams/compare/v0.2.0...v0.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#31](https://github.com/masterpointio/terraform-github-teams/issues/31)) ([735cf08](https://github.com/masterpointio/terraform-github-teams/commit/735cf088ca6c8d8fb4f45e018ab8936c9c0cae02))
+* pin GitHub Actions to commit SHAs (INT-326) ([#19](https://github.com/masterpointio/terraform-github-teams/issues/19)) ([bdd3129](https://github.com/masterpointio/terraform-github-teams/commit/bdd3129c4ab4f2207bb2fef34aefb712aa916fd5))
+
 ## [0.2.0](https://github.com/masterpointio/terraform-github-teams/compare/v0.1.0...v0.2.0) (2025-04-22)
 
 
